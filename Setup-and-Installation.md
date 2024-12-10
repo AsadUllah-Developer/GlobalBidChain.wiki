@@ -10,7 +10,7 @@ This guide will walk you through the setup process for [quicksell.com] on your s
 ## Steps:
 1. Clone the repository:
     bash
-    git clone https://github.com/your-repository-name
+    git clone https://github.com/AsadUllah-Developer/QuickBusinessPlatform
     
 
 2. Install dependencies:
