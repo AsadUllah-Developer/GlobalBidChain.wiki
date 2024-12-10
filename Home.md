@@ -3,8 +3,9 @@
 [quicksell.com] is a business-to-business (B2B) marketplace that connects buyers and sellers efficiently and cost-effectively.
 Buyers can post product requests, and sellers can submit bids to fulfill those requests.
 
-# Here is the Complete documentation for B2B-MODEL,(Advantages, problems and there solution.
-  https://1drv.ms/w/c/40023e659314490b/EQZV8tecriRFhVMJqZ7cBX8BrE7KUnlZdivzSliiTR4b5g?e=txFDf0
+# Here is the Complete documentation for B2B-MODEL.
+ (Advantages, problems, and their solutions).
+  https://bit.ly/3ZLwNhl
 
 ## Features:
 - Seamless posting of product requests by buyers.
