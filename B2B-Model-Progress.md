@@ -26,7 +26,7 @@
   - Ashfaq Created a Sign-in and Sign-up page.
   - Also helped Hubaib in organizing the bid-submitting form.
 
--  #Team Members who failed to achieve the weekly goal:
+  #Team Members who failed to achieve the weekly goal:
   - Ilham Uzair Showed no progress
   - Fawad Khan  showed no progress
   
