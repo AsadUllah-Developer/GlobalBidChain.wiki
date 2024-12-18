@@ -1,7 +1,7 @@
 # B2B Model Progress
 
 
-# Weekly Progress Updates
+# Weekly Progress Updates [Date: 17/12/2024]
 
 ## Week 1
 - **Achievements**: 
@@ -25,6 +25,13 @@
 - **Ashfaq Khan**:
   - Ashfaq Created a Sign-in and Sign-up page.
   - Also helped Hubaib in organizing the bid-submitting form.
+
+- ** Team Members who failed to achieve the weekly goal**:
+  - Ilham Uzair Showed no progress
+  - Fawad Khan  showed no progress
+  
+
+
 
 
 ## Week 2
