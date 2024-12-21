@@ -33,12 +33,19 @@ The back-end team's contributions are led by Asad Ullah, with limited activity f
 ### Asad Ullah:
 
 Asad Ullah has successfully received 3 certifications from Coursera mentioned below.
+
 Here is his presentation link: https://bit.ly/3ZXDnBo
+
 A basic introduction to Cisco: In which he urged that he will ensure the best network connectivity of the platform.
+
 Here is the link for the Cisco Certificate: https://coursera.org/share/d2a0da989a0fb872c2bd7c1e74fb1826
+
 He also revised in his presentation that he was awarded from Coursera in Shopify, On the basis of that certificate he said the he will implement the best marketing strategy.
+
 Here is the Certificate link: https://coursera.org/share/8cd09114c0cf0fe5ec47b64cd42cb47d
+
 He also accepted a certificate in Git and GitHub to improve and update his Git and GitHub skills, through this certificate he will ensure the smooth connectivity of the developers all over the platform.
+
 Here is the Git and GitHub certification link: https://coursera.org/share/44094ca35ef48916c97c1bce3b6f7591
 
 ## Performance Notes
