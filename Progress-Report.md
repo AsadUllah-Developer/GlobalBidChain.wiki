@@ -2,8 +2,9 @@
 
 ### In our previous week's progress meeting, some presentations were made, from which the extent of the progress can be estimated. For details, read upside down.
 
-Team Contributions
-1. Front-End Development
+# Team Contributions
+
+# Front-End Development
 The front-end team has committed significant updates to enhance the platform's UI/UX.
 
 Key Contributors
