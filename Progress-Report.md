@@ -58,7 +58,7 @@ Here is the Git and GitHub certification link: https://coursera.org/share/44094c
 
 # Performance Notes
 
-### SEO Expert: No commits or contributions related to optimization detected.
+ SEO Expert: No commits or contributions related to optimization detected.
 
 # Achievements
 
