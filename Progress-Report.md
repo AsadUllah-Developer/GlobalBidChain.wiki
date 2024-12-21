@@ -50,8 +50,8 @@ Here is the Git and GitHub certification link: https://coursera.org/share/44094c
 
 # Performance Notes
 
-## Ilham Uzair: No activity was detected in the repository.
-## Fawad Khan:  No activity was detected in the repository.
+ Ilham Uzair: No activity was detected in the repository.
+ Fawad Khan:  No activity was detected in the repository.
 
 # SEO Optimization
 
