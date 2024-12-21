@@ -5,10 +5,10 @@ Buyers can post product requests, and sellers can submit bids to fulfill those r
 
 # Here is the Complete documentation for B2B-MODEL.
 
-  Project Thesis:
+  Software Documentation:
   https://bit.ly/3BnOQAU
 
- (Advantages, problems, and their solutions).
+  Questions and Answers(QA).
   https://bit.ly/3ZLwNhl
 
 ## Features:
