@@ -48,26 +48,26 @@ He also accepted a certificate in Git and GitHub to improve and update his Git a
 
 Here is the Git and GitHub certification link: https://coursera.org/share/44094ca35ef48916c97c1bce3b6f7591
 
-## Performance Notes
+# Performance Notes
 
-### Ilham Uzair: No activity was detected in the repository.
-### Fawad Khan:  No activity was detected in the repository.
+## Ilham Uzair: No activity was detected in the repository.
+## Fawad Khan:  No activity was detected in the repository.
 
-## SEO Optimization
+# SEO Optimization
 
-## Performance Notes
+# Performance Notes
 
 ### SEO Expert: No commits or contributions related to optimization detected.
 
-## Achievements
+# Achievements
 
 Integrated front end and learning for the back end are satisfactory.
 Resolved critical issues related to the "Bid Submitting" feature.
 Areas of Improvement
 Back-End Development:
 
-## Contributors Ilham Uzair and Fawad Khan as expected to shock us in the next meeting.
-## SEO Optimization.
+### Contributors Ilham Uzair and Fawad Khan as expected to shock us in the next meeting.
+### SEO Optimization.
 
 The SEO expert also needs to show us some progress in the upcoming #progress Meeting.
 
