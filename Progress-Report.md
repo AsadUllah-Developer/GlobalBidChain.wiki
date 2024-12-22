@@ -16,6 +16,7 @@ Hubaib worked on re-designing the submitting form.
 Integrated video as a hero section.
 Implemented UX through Java Script in the submitting form.
 Here is the Hubaib Khan Presentation link:
+https://1drv.ms/p/c/5de7b8cfedd71b39/ERARFjVzB3VPpET8CsoABHQBmI-2F68y7LlyzXtdDPh68g?e=8KWYhD
 
 ### Ashfaq:
 
