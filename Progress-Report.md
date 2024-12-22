@@ -23,7 +23,7 @@ https://1drv.ms/p/c/5de7b8cfedd71b39/ERARFjVzB3VPpET8CsoABHQBmI-2F68y7LlyzXtdDPh
 Ashfaq Khan re-designed the sign-up page and implemented some unique features in that.
 He also integrated the code into the GitHub Repository.
 He worked with Hubaib Khan, as a frontend developer, so Hubaib Khan and Ashfaq Khan have the same presentation.
-Here is the Ashfaq Khan Presentation link:
+Here is the Ashfaq Khan Presentation link: https://1drv.ms/p/c/5de7b8cfedd71b39/ERARFjVzB3VPpET8CsoABHQBmI-2F68y7LlyzXtdDPh68g?e=8KWYhD
 
 ## Back-End Development
 
