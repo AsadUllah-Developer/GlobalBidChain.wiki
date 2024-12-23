@@ -5,7 +5,7 @@
 
 # Backend Developers:
 
-## Asad Ullah:
+## Asad Ullah: https://shorter.me/2Jt3X
 
 Asad Ullah is a Project Manager and backend developer In, today's meeting he discussed Software Engineering. Functional Requirements, Non-functional Requirements. He actively attended the meeting and participated well.
 
@@ -24,7 +24,7 @@ Showed nothing once again. But expected to present well in the next progress mee
 
 # Frontend Developers:
 
-## Hubaib Khan:
+## Hubaib Khan: https://shorter.me/AGs8T
 Hubaib Khan presented very well, he researched logo design and put in place his research thoughts about logo design for our platform. Being a frontend developer Hubaib Khan also worked as a graphic designer for building this project.
 
 Here is Hubaib Khan's Presentation link:  
