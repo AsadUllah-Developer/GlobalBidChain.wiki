@@ -1,6 +1,6 @@
 # Overview
 
-## This is the second progress report, where, as usual, a presentation was made by the developers' community. This was also an introductory meeting in which Software Engineering principles were discussed. A graphic designer and frontend developer Hubaib Khan showed some research on designing a logo for our platform and so on so forth.
+### This is the second progress report, in which the developers' community presented, as usual. This was also an introductory meeting in which Software Engineering principles were discussed. Graphic designer and frontend developer Hubaib Khan showed some research on designing a logo for our platform, and so on.
 
 
 # Backend Developers:
@@ -49,12 +49,16 @@ SEO expert again failed to show up.
 
 # Conclusion:
 
-## Overall the progress meeting was conducted very well, All the Supervisors were there, and Sir Dr. Sabir shared his valuable suggestions with us. Sir Abdullah was part of the meeting. And Engineer Ihsaan was also part of the meeting.
+### Overall the progress meeting was conducted very well, All the Supervisors were there, and Sir Dr. Sabir shared his valuable suggestions with us. Sir Abdullah was part of the meeting. And Engineer Ihsaan was also part of the meeting.
 
 # Future Plan:
+
 Some more pages will be added to the front end.
+
 A Logo will be developed.
+
 Buyer and seller portals will be designed.
+
 A notification page will be designed.
 
 A javascript and frameworks will be studied, and an ERD and Data flow diagram will be designed.
