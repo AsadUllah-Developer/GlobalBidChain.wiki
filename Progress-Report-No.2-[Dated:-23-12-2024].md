@@ -24,10 +24,11 @@ Showed nothing once again. But expected to present well in the next progress mee
 
 # Frontend Developers:
 
-## Hubaib Khan: https://shorter.me/AGs8T
+## Hubaib Khan:
+
 Hubaib Khan presented very well, he researched logo design and put in place his research thoughts about logo design for our platform. Being a frontend developer Hubaib Khan also worked as a graphic designer for building this project.
 
-Here is Hubaib Khan's Presentation link:  https://1drv.ms/p/c/5de7b8cfedd71b39/ERG5m-Z0skNGuFCPfHM2SA8BtlbhgGFZyymNiyIXYHpFAw?e=dqwf19
+Here is Hubaib Khan's Presentation link:  https://shorter.me/AGs8T
 
 ## Ashfaq Khan: 
 
@@ -39,7 +40,7 @@ Here is Ashfaq Khan's Presentation link:
 
 A newbie added to the frontend group presented his intro and shared his experience in frontend technology like HTML, CSS, and JavaScript.
 
-Here is Waqas Khan's Presentation link: 
+Here is Waqas Khan's Presentation link: https://shorter.me/ok5Ij
 
 # SEO Expert:(Final Notice Issued)
 
