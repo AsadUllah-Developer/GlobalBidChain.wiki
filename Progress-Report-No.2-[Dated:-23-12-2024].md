@@ -5,11 +5,11 @@
 
 # Backend Developers:
 
-## Asad Ullah: https://shorter.me/2Jt3X
+## Asad Ullah:
 
 Asad Ullah is a Project Manager and backend developer In, today's meeting he discussed Software Engineering. Functional Requirements, Non-functional Requirements. He actively attended the meeting and participated well.
 
-Here is his presentation link:
+Here is his presentation link: https://shorter.me/2Jt3X
 
 
 ## Fawad Alam:
