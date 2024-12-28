@@ -1,6 +1,6 @@
-# Welcome to [quicksell.com] B2B Marketplace
+# Welcome to [QuickConnect.com] B2B Marketplace
 
-[quicksell.com] is a business-to-business (B2B) marketplace that connects buyers and sellers efficiently and cost-effectively.
+[Quick connect.com] is a business-to-business (B2B) marketplace that connects buyers and sellers efficiently and cost-effectively.
 Buyers can post product requests, and sellers can submit bids to fulfill those requests.
 
 # Here is the Complete documentation for B2B-MODEL.
