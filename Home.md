@@ -1,6 +1,6 @@
 # Welcome to [QuickConnect.com] B2B Marketplace
 
-[Quick connect.com] is a business-to-business (B2B) marketplace that connects buyers and sellers efficiently and cost-effectively.
+[QuickConnect.com] is a business-to-business (B2B) marketplace that connects buyers and sellers efficiently and cost-effectively.
 Buyers can post product requests, and sellers can submit bids to fulfill those requests.
 
 # Here is the Complete documentation for B2B-MODEL.
