@@ -34,7 +34,7 @@ Here is Hubaib Khan's Presentation link:  https://shorter.me/AGs8T
 
 Ashfaq Khan performed very well in the meeting he put in place some endeavors that he already completed like designing sign-in and sign-up pages. and is excited to perform more in the next meeting.
 
-Here is Ashfaq Khan's Presentation link:
+Here is Ashfaq Khan's Presentation link: https://shorter.me/fqeJP
 
 # Waqas Khan:
 
