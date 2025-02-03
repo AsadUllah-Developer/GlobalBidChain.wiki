@@ -1,0 +1,1 @@
+This is the Agreement policy of Project ## "GlobalBidChain":https://www.jotform.com/sign/250335011690042/invite/01jk6g9qdp2f33dfbffa698445
