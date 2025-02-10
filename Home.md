@@ -1,9 +1,9 @@
-
-<img width="956" alt="ERD OF GlobalBidChain" src="https://github.com/user-attachments/assets/06f4de2e-dec2-475a-9b00-ac14acbf64c6" />
 # Welcome to [GlobalBidChain.com] B2B Marketplace
 
 [GlobalBidChain.com] is a business-to-business (B2B) marketplace that connects buyers and sellers efficiently and cost-effectively.
 Buyers can post product requests, and sellers can submit bids to fulfill those requests.
+
+<img width="956" alt="ERD OF GlobalBidChain" src="https://github.com/user-attachments/assets/06f4de2e-dec2-475a-9b00-ac14acbf64c6" />
 
 # Here is the Complete documentation for B2B-MODEL.
 
