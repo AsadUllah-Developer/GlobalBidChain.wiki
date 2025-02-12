@@ -1,0 +1,1 @@
+## This is the Logo Documentation of GlobalBidChain : https://shorter.me/Cx0VR
