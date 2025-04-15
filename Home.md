@@ -23,4 +23,8 @@ Buyers can post product requests, and sellers can submit bids to fulfill those r
 To get started, follow the installation and setup instructions on the [Setup and Installation] page.
 
 
+<img width="528" alt="GBC Plan" src="https://github.com/user-attachments/assets/99b152db-50b0-4f01-9c99-c6787e4be283" />
+
+
+
 <img width="960" alt="B2B Model" src="https://github.com/user-attachments/assets/abebfed1-25a3-4478-a2b3-22b98a3ec6af">
